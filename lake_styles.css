@@ -1,0 +1,142 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: [您的姓名]
+   Date: September 27, 2025
+   
+   Filename: lake_styles.css
+*/
+@charset "UTF-8"; /* 定义字符编码以支持国际字符 */
+
+/* 使用系统字体替代自定义字体，满足任务 3.b */
+body {
+  background-color: #f0fff0; /* 淡绿色背景，匹配截图 */
+  color: #333;
+  font-family: Georgia, serif; /* 简洁字体 */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+header {
+  background: url('lake_sunset.jpg') no-repeat center; /* 添加背景图像 */
+  background-size: cover;
+  color: white;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  margin: 0;
+  font-size: 2em;
+}
+
+nav.top-nav ul {
+  list-style-type: none;
+  padding: 10px 0;
+  display: flex;
+  justify-content: center;
+  background-color: rgba(128, 0, 128, 0.8); /* 半透明紫色导航 */
+}
+
+nav.top-nav ul li {
+  margin: 0 15px;
+}
+
+nav.top-nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+nav.top-nav ul li a:hover { /* 伪类 */
+  color: #ff69b4;
+}
+
+#leftcol {
+  flex: 2; /* 左侧占 2/3 */
+  padding: 20px;
+}
+
+#leftcol h1 {
+  font-family: Georgia, serif;
+  color: #228b22; /* 绿色标题 */
+}
+
+#leftcol p::first-letter { /* 伪元素 */
+  font-size: 2em;
+  color: #8b0000;
+}
+
+.sidebar-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 两列侧边栏 */
+  gap: 20px;
+  margin-top: 20px;
+}
+
+aside {
+  padding: 10px;
+  background-color: #f4a460; /* 沙褐色侧边栏 */
+}
+
+aside ul {
+  list-style-type: square; /* 列表样式 */
+  padding-left: 20px;
+}
+
+aside ul li::before { /* 伪元素生成内容 */
+  content: "• ";
+}
+
+#rightcol {
+  flex: 1; /* 右侧占 1/3 */
+  padding: 20px;
+  background-color: #d2b48c; /* 棕色背景 */
+}
+
+#rightcol nav h2 {
+  color: #800080; /* 紫色标题 */
+  font-family: Georgia, serif;
+}
+
+#rightcol nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+#rightcol nav ul li a {
+  color: #333;
+  text-decoration: none;
+}
+
+#rightcol nav ul li a:hover {
+  color: #ff69b4;
+}
+
+blockquote {
+  margin-top: 20px;
+  padding: 10px;
+  border-left: 4px solid #228b22;
+  font-style: italic;
+}
+
+footer {
+  clear: both;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  background-color: #228b22;
+  color: white;
+}
+
+footer::after { /* 伪元素生成内容 */
+  content: "© 2025 Great Lakescape Lodge - 41022 Lakeshore Drive, Baileys Harbor, WI 54202 - 920.555.9509";
+  display: block;
+  font-size: 0.8em;
+}
